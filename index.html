@@ -1,21 +1,31 @@
 <!doctype html>
 <html lang="zh-CN">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>架构流程设计器 · 独立版</title>
     <style>
-    .coolma-flow-root,
-    .coolma-flow-root,
-    #app {
-      height: 100%;
-      margin: 0;
-    }
-  </style>
-  <script type="module" crossorigin src="./preview-assets/index.Co4IiqwG.js"></script>
-  <link rel="stylesheet" crossorigin href="./preview-assets/index.lWA5mRLH.css">
-</head>
+      html, body, #app { height: 100%; margin: 0; }
+    </style>
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
   <body>
     <div id="app"></div>
+    <script src="./vue.global.prod.js"></script>
+    <script src="./assets/index.js"></script>
+    <script>
+      const bundle = window.PluginCoolmaHelVue3FlowMeta2d || window.HelLibProxy?.getLib?.('plugin-coolma-hel-vue3-flow-meta2d');
+      if (!bundle?.FlowMeta2dView) throw new Error('HEL 产物未导出 FlowMeta2dView');
+      Vue.createApp({
+        render: () =>
+          Vue.h(bundle.FlowMeta2dView, {
+            target: 'workspace',
+            locale: 'zh-CN',
+            mode: 'light',
+            capabilities: {},
+            assets: {},
+          }),
+      }).mount('#app');
+    </script>
   </body>
 </html>
