@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "kind": "view",
+  "id": "plugin-coolma-hel-vue3-flow-meta2d",
+  "version": "0.1.0",
+  "name": "架构流程设计器",
+  "description": "le5le diagram-flow 架构流程设计器移植版：图形库 / 图层 / 属性 / 事件 / 动画 / 代码视图齐全，工程存本地 IndexedDB，可导入导出 JSON 与导出 PNG。",
+  "compatibility": {
+    "hostId": "coolma.desktop.vue3",
+    "viewApiRange": "^1.0.0",
+    "runtime": "vue3",
+    "vueRange": ">=3.5.0 <4.0.0"
+  },
+  "targets": [
+    {
+      "id": "workspace",
+      "layout": "FlowMeta2dView",
+      "role": "view",
+      "required": true,
+      "description": "接管编辑器主区，顶栏与侧栏保留"
+    }
+  ],
+  "entry": {
+    "title": "架构流程设计器",
+    "icon": "schema",
+    "order": 31
+  },
+  "capabilities": [],
+  "theme": {
+    "modes": [
+      "light"
+    ],
+    "defaultMode": "light",
+    "tokens": {
+      "accentSeed": "#0052d9",
+      "primary": "#0052d9",
+      "onPrimary": "#ffffff",
+      "background": "#ffffff",
+      "surface": "#ffffff",
+      "sidebar": "#f3f5f8",
+      "text": "#1f2937",
+      "textMuted": "#64748b",
+      "border": "rgba(31, 41, 55, 0.12)",
+      "hover": "rgba(31, 41, 55, 0.06)",
+      "selection": "rgba(0, 82, 217, 0.16)",
+      "primarySoft": "#e6efff",
+      "codeBackground": "rgba(31, 41, 55, 0.05)"
+    },
+    "palette": [
+      {
+        "hex": "#ffffff",
+        "weight": 0.4
+      },
+      {
+        "hex": "#e6efff",
+        "weight": 0.25
+      },
+      {
+        "hex": "#0052d9",
+        "weight": 0.2
+      },
+      {
+        "hex": "#1f2937",
+        "weight": 0.15
+      }
+    ],
+    "preferences": {}
+  },
+  "exports": {
+    "viewDefinition": "viewDefinition",
+    "layout": "FlowMeta2dView"
+  },
+  "slots": [],
+  "assets": [],
+  "attribution": {
+    "role": "上游应用移植",
+    "note": "源码取自 le5le/meta2d.js 仓库的 diagram-flow（MIT, Copyright le5le）。移植改动集中在一处记录：去掉 vue-router、布局改由容器决定、13 处 document.querySelector('le5le-meta2d') 改走本包的单实例注册表、键盘监听收进容器、扩展包 echarts/uml 改按需远程加载。"
+  },
+  "distribution": {
+    "visibility": "public-template",
+    "publish": false,
+    "offline": true,
+    "note": "工程数据存自身 IndexedDB（localforage），导出走文件，不依赖宿主 notes / command 通道。"
+  },
+  "license": {
+    "code": "MIT",
+    "upstream": "MIT"
+  }
+}

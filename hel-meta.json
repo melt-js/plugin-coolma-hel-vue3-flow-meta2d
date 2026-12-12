@@ -1,0 +1,61 @@
+{
+  "app": {
+    "name": "plugin-coolma-hel-vue3-flow-meta2d",
+    "app_group_name": "plugin-coolma-hel-vue3-flow-meta2d",
+    "git_repo_url": "https://github.com/ui-javascript/coolma-all",
+    "online_version": "0.1.0",
+    "build_version": "0.1.0",
+    "platform": "unpkg",
+    "create_at": "2026-12-12T13:58:37.577Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "",
+    "sub_app_version": "plugin-coolma-hel-vue3-flow-meta2d@0.1.0",
+    "version_tag": "0.1.0",
+    "src_map": {
+      "webDirPath": "https://melt-js.github.io/plugin-coolma-hel-vue3-flow-meta2d/",
+      "htmlIndexSrc": "",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [
+        "https://melt-js.github.io/plugin-coolma-hel-vue3-flow-meta2d/assets/style.css"
+      ],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/plugin-coolma-hel-vue3-flow-meta2d/assets/index.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/plugin-coolma-hel-vue3-flow-meta2d/assets/index.js",
+            "defer": "defer"
+          }
+        }
+      ],
+      "bodyAssetList": []
+    },
+    "html_content": "",
+    "create_at": "2026-12-12T13:58:37.577Z",
+    "desc": "HEL 远程视图：le5le diagram-flow 架构流程设计器（Vue3 + TDesign + monaco），移植进 Coolma 主工作区",
+    "view": {
+      "schema_version": 3,
+      "kind": "view",
+      "descriptor_url": "https://melt-js.github.io/plugin-coolma-hel-vue3-flow-meta2d/view.json",
+      "descriptor_sha256": "f1065aae2e7ec6ca4eb2055142cbafb81ce0c647cfb8f5f86a7c6eddcccb5398",
+      "id": "plugin-coolma-hel-vue3-flow-meta2d",
+      "runtime": "vue3",
+      "view_api_range": "^1.0.0",
+      "targets": [
+        "workspace"
+      ],
+      "export_name": "viewDefinition"
+    }
+  }
+}
