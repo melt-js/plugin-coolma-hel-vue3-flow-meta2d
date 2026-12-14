@@ -4,7 +4,7 @@
   "id": "plugin-coolma-hel-vue3-flow-meta2d",
   "version": "0.1.0",
   "name": "架构流程设计器",
-  "description": "le5le diagram-flow 架构流程设计器移植版：图形库 / 图层 / 属性 / 事件 / 动画 / 代码视图齐全，工程存本地 IndexedDB，可导入导出 JSON 与导出 PNG。",
+  "description": "le5le diagram-flow 架构流程设计器移植版：图形库 / 图层 / 属性 / 事件 / 动画 / 代码视图齐全；工程存本地 IndexedDB，在 Coolma 里可另存为笔记、从笔记打开，也支持导入导出 JSON 与导出 PNG。",
   "compatibility": {
     "hostId": "coolma.desktop.vue3",
     "viewApiRange": "^1.0.0",
@@ -25,7 +25,11 @@
     "icon": "schema",
     "order": 31
   },
-  "capabilities": [],
+  "capabilities": [
+    "notes:list",
+    "notes:content",
+    "notes:command"
+  ],
   "theme": {
     "modes": [
       "light"
@@ -80,7 +84,7 @@
     "visibility": "public-template",
     "publish": false,
     "offline": true,
-    "note": "工程数据存自身 IndexedDB（localforage），导出走文件，不依赖宿主 notes / command 通道。"
+    "note": "工程数据以本包 IndexedDB（localforage）为工作副本；在 Coolma 宿主内可经 capabilities（notes:list / notes:content / notes:command）另存为笔记并从笔记打开，无宿主时相关入口不出现。"
   },
   "license": {
     "code": "MIT",
